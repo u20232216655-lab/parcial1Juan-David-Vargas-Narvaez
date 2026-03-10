@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore</title>
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
+    <script type="text/javascript" src="js/script.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand">TechStore</a>
+
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="container mt-4">
+        <h1>Bienvenidos a TechStore</h1>
+        <p id="descripcion">La mejor tienda de tecnología.</p>
+
+        <button class="btn btn-primary" onclick="cambiarTexto()">Cambiar texto</button>
+        <button class="btn btn-secondary" onclick="modoOscuro()">Modo oscuro</button>
+    </header>
+
+    <section class="container mt-5" id="productos">
+
+        <h2>Productos</h2>
+        <div class="card" style="width: 18rem;">
+            <img src="laptop.webp" class="card-img-top" alt="Laptop gaming">
+            <div class="card-body">
+                <h5 class="card-title">Laptop Gamer</h5>
+                <p class="card-text">Potente laptop para juegos</p>
+                <button class="btn btn-primary" onclick="agregarCarrito()" >Agregar</button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="mousegamer.webp" class="card-img-top" alt="mouse gamer">
+            <div class="card-body">
+                <h5 class="card-title">Mouse Gamer</h5>
+                <p class="card-text">Alta precision</p>
+                <button class="btn btn-primary" onclick="agregarCarrito()" >Agregar</button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="diademas.webp" class="card-img-top" alt="Diademas gamer">
+            <div class="card-body">
+                <h5 class="card-title">Diademas Gamer</h5>
+                <p class="card-text">Diademas perfectas para jugar con insulacion sonora</p>
+                <button class="btn btn-primary" onclick="agregarCarrito()" >Agregar</button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="gamepass.webp" class="card-img-top" alt="gamepass">
+            <div class="card-body">
+                <h5 class="card-title">Suscripcion a game pass</h5>
+                <p class="card-text">Suscribite a game pass a por solo 30mil pesos</p>
+                <button class="btn btn-primary" onclick="agregarCarrito()" >Agregar</button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="memoriaram.webp" class="card-img-top" alt="Memoria RAM">
+            <div class="card-body">
+                <h5 class="card-title">Memoria RAM</h5>
+                <p class="card-text">Caracteristicas: DDR5 16 GB Fury</p>
+                <button class="btn btn-primary" onclick="agregarCarrito()" >Agregar</button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="monitor.webp" class="card-img-top" alt="monitor">
+            <div class="card-body">
+                <h5 class="card-title">Monitor gamer</h5>
+                <p class="card-text">Monitor gamer ASUS 24 ULTRA WIDE 244hz</p>
+                <button class="btn btn-primary" onclick="agregarCarrito()" >Agregar</button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="tarjeta grafica 5090.webp" class="card-img-top" alt="tarjeta grafica">
+            <div class="card-body">
+                <h5 class="card-title">Tarjeta Grafica</h5>
+                <p class="card-text">Tarjeta grafica RTX 5090 32GB</p>
+                <button class="btn btn-primary" onclick="agregarCarrito()" >Agregar</button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="computador.webp" class="card-img-top" alt="computador">
+            <div class="card-body">
+                <h5 class="card-title">Computador gamer</h5>
+                <p class="card-text">Computador potente para juegos</p>
+                <button class="btn btn-primary" onclick="agregarCarrito()" >Agregar</button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="teclado.webp" class="card-img-top" alt="teclado gaming">
+            <div class="card-body">
+                <h5 class="card-title">teclado gamer</h5>
+                <p class="card-text">Teclado mecanico para jugar</p>
+                <button class="btn btn-primary" onclick="agregarCarrito()" >Agregar</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mt-5" id="contacto">
+
+        <h2>Contacto</h2>
+
+        <form id="enviarFormulario">
+
+            <input type="text" id="nombre" placeholder="Nombre" class="form-control mb-2" required>
+
+            <input type="text" id="apellido" placeholder="apellido" class="form-control mb-2" required>
+
+            <input type="number" id="edad" placeholder="edad" class="form-control mb-2" required>
+
+            <input type="text" id="genero" placeholder="genero" class="form-control mb-2" required>
+
+            <input type="text" id="direccion" placeholder="direccion" class="form-control mb-2" required>
+
+            <input type="tel" id="telefono" placeholder="telefono" class="form-control mb-2" required>
+
+            <input type="email" id="correo" placeholder="correo electronico" class="form-control mb-2" required>
+
+            <button class="btn btn-primary" onclick="enviarFormulario()">Enviar</button>    
+        </form>
+
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
